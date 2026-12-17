@@ -315,7 +315,7 @@
       setText('be-early-gap', '월 ' + signed(r.normal.monthly - r.early.monthly));
       setText('be-early-total', signed(r.totals.early.pv - r.totals.normal.pv));
       setText('be-early-note', okEarly
-        ? r.early.monthsEarly + '개월 앞당겨 ' + pct(r.early.rate) + '로 받습니다. ' + josa(r.breakEven.early.label) + ' 전에 세상을 떠나면 조기 수령이 유리하고, 그 뒤까지 살면 정상 수령이 유리합니다.'
+        ? r.early.monthsEarly + '개월 앞당겨 ' + pct(r.early.rate) + '로 받습니다. ' + r.breakEven.early.label + ' 전에 세상을 떠나면 조기 수령이 유리하고, 그 뒤까지 살면 정상 수령이 유리합니다.'
         : '기대수명 ' + r.lifeAge + '세까지는 정상 수령이 조기 수령을 앞서지 못합니다.');
     }
 

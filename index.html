@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>국민연금 조기·연기 수령 손익분기 계산기 — 2026년 A값 3,193,511원·건보 피부양자까지 | 수령플랜</title>
+<meta name="description" content="출생연도와 예상 연금액만 넣으면 조기(최대 5년·30% 감액)·정상·연기(최대 5년·36% 가산, 50~90% 부분연기) 수령의 월액과 손익분기 나이를 계산합니다. 2026년 A값 3,193,511원 기준 조기수령 지급정지, 2026-06-17 시행 개정으로 A값+200만원(5,193,511원) 이상일 때만 재직 감액, 건강보험 피부양자 연 2,000만원·1,000만원 임계점까지 한 화면에서 확인합니다.">
+<meta name="keywords" content="국민연금 조기수령 계산기, 국민연금 연기연금, 조기노령연금 감액, 연기 가산 7.2%, 부분연기 50%, 손익분기 나이, 국민연금 A값 3193511, 2026 A값, 소득활동에 따른 노령연금 감액, 5193511, 건강보험 피부양자 2000만원, 재산 과세표준 5.4억, 수령플랜">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="tldR3Ye_xc5_NdtmMdgGuYQ8KIDD53MluiDKv1t4-3Y">
+<meta name="naver-site-verification" content="cfa4a30b9a286ac59415d08c323de349792c9cec">
+<meta name="author" content="PensionTiming">
+<meta name="theme-color" content="#1d4e89" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1218" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://jkjh4214-art.github.io/pension-timing/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css?v=20261217a">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="수령플랜 PensionTiming">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="국민연금 조기·정상·연기 수령 손익분기 계산기 — 수령플랜">
+<meta property="og:description" content="조기 30% 감액 vs 연기 36% 가산, 내 기대수명에서 어느 쪽이 유리한지 손익분기 나이로 계산합니다. 2026년 A값 3,193,511원, 재직 감액 A값+200만원, 건보 피부양자 2,000만원 임계점 반영.">
+<meta property="og:url" content="https://jkjh4214-art.github.io/pension-timing/">
+<meta property="og:image" content="https://jkjh4214-art.github.io/pension-timing/og-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="수령플랜 — 국민연금 조기·정상·연기 수령 손익분기 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="국민연금 조기·연기 손익분기 계산기 — 수령플랜">
+<meta name="twitter:description" content="조기 30% 감액, 연기 36% 가산, 부분연기 50~90%. 내 나이와 예상 연금액으로 손익분기 나이를 계산합니다.">
+<meta name="twitter:image" content="https://jkjh4214-art.github.io/pension-timing/og-cover.png">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3ELPQWRYY4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3ELPQWRYY4');
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "수령플랜 — 국민연금 조기·정상·연기 수령 손익분기 계산기",
+  "alternateName": "PensionTiming Korea national pension early, normal and deferred claiming break-even calculator",
+  "url": "https://jkjh4214-art.github.io/pension-timing/",
+  "applicationCategory": "FinanceApplication",
+  "applicationSubCategory": "Retirement pension calculator",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "description": "출생연도와 예상 연금액으로 국민연금 조기(최대 5년·30% 감액)·정상·연기(최대 5년·36% 가산, 50~90% 부분연기) 수령의 월 수령액과 누적 수령액 손익분기 나이를 계산하는 무료 웹 도구입니다. 2026년 A값 3,193,511원 기준 조기노령연금 지급정지, 2026년 6월 17일 시행 개정에 따른 재직 감액(A값+200만원), 건강보험 피부양자 소득 2,000만원·재산 과세표준 5.4억 기준을 함께 판정합니다.",
+  "featureList": [
+    "출생연도별 노령연금 지급개시연령(60~65세)과 조기노령연금 개시연령",
+    "조기 수령 — 1개월 0.5%·1년 6%·최대 30% 감액, 월 수령액과 손익분기 나이",
+    "연기 수령 — 1개월 0.6%·1년 7.2%·최대 36% 가산, 50~90% 부분연기와 비연기분 동시 지급",
+    "부양가족연금은 감액·가산 대상에서 제외(조기·연기 모두 전액 지급)",
+    "2026년 A값 3,193,511원 초과 시 조기노령연금 청구 불가·지급 정지",
+    "2026-06-17 시행 개정 — A값+200만원(5,193,511원) 이상일 때만 구간별 재직 감액(한도 기본연금액의 1/2)",
+    "건강보험 피부양자 임계점 — 연 2,000만원, 재산 과표 5.4억 초과 시 연 1,000만원",
+    "물가연동·할인율을 반영한 기대수명까지 누적 수령액 비교",
+    "결과 이미지(1080×1350) 저장과 조건 링크 공유"
+  ],
+  "publisher": { "@type": "Organization", "name": "PensionTiming" }
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ── 히어로 ───────────────────────────────────────────── -->
+  <header class="hero">
+    <div class="brand"><span class="dot">수</span> 수령플랜 <span class="brand-en">PensionTiming</span></div>
+    <h1>국민연금, <span class="hl">언제 받으면 유리한가</span></h1>
+    <p class="lead">출생연도와 예상 연금액만 넣으면 <strong>조기 수령(최대 5년·30% 감액)</strong>, <strong>정상 수령</strong>, <strong>연기 수령(최대 5년·36% 가산, 50~90% 부분연기)</strong>의 월 수령액과 <strong>손익분기 나이</strong>를 함께 계산합니다. 2026년 A값 <strong>3,193,511원</strong> 기준의 조기수령 지급정지와, 2026년 6월 17일 시행 개정으로 <strong>A값+200만원(5,193,511원)</strong> 이상일 때만 적용되는 재직 감액까지 나눠 보여 줍니다.</p>
+    <ul class="hero-facts">
+      <li><b>-0.5%</b><span>조기 1개월 감액 (1년 6% · 최대 30%)</span></li>
+      <li><b>+0.6%</b><span>연기 1개월 가산 (1년 7.2% · 최대 36%)</span></li>
+      <li><b>3,193,511원</b><span>2026년 A값 — 조기수령 지급정지 기준</span></li>
+    </ul>
+  </header>
+
+  <main>
+    <!-- ── 1. 입력 ─────────────────────────────────────────── -->
+    <section class="panel" id="sec-input">
+      <div class="panel-head">
+        <span class="step">1</span>
+        <h2>내 조건을 넣어 주세요</h2>
+        <span class="asof" id="input-asof">2026년 기준</span>
+      </div>
+
+      <div class="field three">
+        <div>
+          <label class="field-label" for="birth-year">출생연도</label>
+          <input type="number" id="birth-year" value="1969" min="1940" max="2005" step="1" inputmode="numeric">
+          <p class="hint tiny" id="hint-age">정상 수령 65세 · 조기 60세부터</p>
+        </div>
+        <div>
+          <label class="field-label" for="base">예상 연금 월액 (정상 수령 기준)</label>
+          <input type="number" id="base" value="1000000" min="0" step="10000" inputmode="numeric">
+          <div class="quick" data-target="base">
+            <button type="button" class="chip" data-val="800000">80만</button>
+            <button type="button" class="chip" data-val="1000000">100만</button>
+            <button type="button" class="chip" data-val="1500000">150만</button>
+            <button type="button" class="chip" data-val="2000000">200만</button>
+          </div>
+        </div>
+        <div>
+          <label class="field-label" for="dep">부양가족연금 월액</label>
+          <input type="number" id="dep" value="0" min="0" step="10" inputmode="numeric">
+          <div class="quick" data-target="dep">
+            <button type="button" class="chip" data-val="0">없음</button>
+            <button type="button" class="chip" data-val="25550">배우자</button>
+            <button type="button" class="chip" data-val="17030">자녀·부모</button>
+          </div>
+        </div>
+      </div>
+      <p class="hint">국민연금공단 <b>내 연금 알아보기</b>의 예상 월액을 넣으세요. 부양가족연금은 따로 넣으며 <b>감액·가산 대상이 아닙니다</b>(2026년 배우자 연 306,630원 = 월 25,550원, 자녀·부모 1인당 연 204,360원 = 월 17,030원).</p>
+
+      <div class="field two" style="margin-top:18px">
+        <div>
+          <label class="field-label" for="early-years">조기 수령 — 정상 개시보다 앞당길 기간</label>
+          <div class="amount-row">
+            <select id="early-years">
+              <option value="0">0년</option>
+              <option value="1">1년</option>
+              <option value="2">2년</option>
+              <option value="3">3년</option>
+              <option value="4">4년</option>
+              <option value="5" selected>5년 (최대)</option>
+            </select>
+            <select id="early-months">
+              <option value="0" selected>0개월</option>
+              <option value="1">1개월</option>
+              <option value="2">2개월</option>
+              <option value="3">3개월</option>
+              <option value="4">4개월</option>
+              <option value="5">5개월</option>
+              <option value="6">6개월</option>
+              <option value="7">7개월</option>
+              <option value="8">8개월</option>
+              <option value="9">9개월</option>
+              <option value="10">10개월</option>
+              <option value="11">11개월</option>
+            </select>
+          </div>
+          <p class="hint tiny" id="hint-early">60세부터 · 지급률 70%</p>
+        </div>
+        <div>
+          <label class="field-label" for="defer-ratio">연기 수령 — 연기 비율(부분연기)</label>
+          <div class="amount-row">
+            <select id="defer-ratio">
+              <option value="100" selected>전부 연기 (100%)</option>
+              <option value="90">90% 연기</option>
+              <option value="80">80% 연기</option>
+              <option value="70">70% 연기</option>
+              <option value="60">60% 연기</option>
+              <option value="50">50% 연기</option>
+            </select>
+          </div>
+          <p class="hint tiny" id="hint-ratio">연기하지 않은 0%는 정상 개시부터 지급</p>
+        </div>
+      </div>
+
+      <div class="field two" style="margin-top:18px">
+        <div>
+          <label class="field-label" for="defer-years">연기 수령 — 미룰 기간(최대 5년)</label>
+          <div class="amount-row">
+            <select id="defer-years">
+              <option value="0">0년</option>
+              <option value="1">1년</option>
+              <option value="2">2년</option>
+              <option value="3">3년</option>
+              <option value="4">4년</option>
+              <option value="5" selected>5년 (최대)</option>
+            </select>
+            <select id="defer-months">
+              <option value="0" selected>0개월</option>
+              <option value="1">1개월</option>
+              <option value="2">2개월</option>
+              <option value="3">3개월</option>
+              <option value="4">4개월</option>
+              <option value="5">5개월</option>
+              <option value="6">6개월</option>
+              <option value="7">7개월</option>
+              <option value="8">8개월</option>
+              <option value="9">9개월</option>
+              <option value="10">10개월</option>
+              <option value="11">11개월</option>
+            </select>
+          </div>
+          <p class="hint tiny" id="hint-defer">70세부터 · 가산 36%</p>
+        </div>
+        <div>
+          <label class="field-label" for="life-age">기대수명 <span id="life-age-label">85세</span></label>
+          <input type="range" id="life-age" value="85" min="65" max="100" step="1">
+          <div class="amount-row" style="margin-top:8px">
+            <select id="inflation">
+              <option value="0">물가연동 0%</option>
+              <option value="1">물가연동 1.0%</option>
+              <option value="2.1" selected>물가연동 2.1% (2026년)</option>
+              <option value="3">물가연동 3.0%</option>
+            </select>
+            <select id="discount">
+              <option value="0" selected>할인 없음 (명목 합계)</option>
+              <option value="2">실질 할인 2%</option>
+              <option value="3">실질 할인 3%</option>
+              <option value="5">실질 할인 5%</option>
+            </select>
+          </div>
+          <p class="hint tiny">할인을 넣으면 “지금 받은 돈을 굴렸을 때”와 같은 기준으로 비교합니다.</p>
+        </div>
+      </div>
+
+      <details style="margin-top:16px">
+        <summary>소득·재산 조건 넣기 (재직 감액·건보 피부양자 판정)</summary>
+        <div class="field three" style="margin-top:14px">
+          <div>
+            <label class="field-label" for="income">수급 중 월평균소득금액</label>
+            <input type="number" id="income" value="0" min="0" step="10000" inputmode="numeric">
+            <div class="quick" data-target="income">
+              <button type="button" class="chip" data-val="0">없음</button>
+              <button type="button" class="chip" data-val="2500000">250만</button>
+              <button type="button" class="chip" data-val="3500000">350만</button>
+              <button type="button" class="chip" data-val="5000000">500만</button>
+            </div>
+          </div>
+          <div>
+            <label class="field-label" for="other-income">연 기타소득 (이자·배당 등)</label>
+            <input type="number" id="other-income" value="0" min="0" step="10000" inputmode="numeric">
+            <p class="hint tiny">건보 피부양자 소득 합계에 더해집니다.</p>
+          </div>
+          <div>
+            <label class="field-label" for="property-tax">재산세 과세표준 합 (만원)</label>
+            <input type="number" id="property-tax" value="0" min="0" step="1000" inputmode="numeric">
+            <div class="quick" data-target="property-tax">
+              <button type="button" class="chip" data-val="0">없음</button>
+              <button type="button" class="chip" data-val="30000">3억</button>
+              <button type="button" class="chip" data-val="60000">6억</button>
+              <button type="button" class="chip" data-val="95000">9.5억</button>
+            </div>
+          </div>
+        </div>
+        <div class="check-grid">
+          <label class="chk"><input type="checkbox" id="insured10" checked> 국민연금 가입기간 10년 이상 (조기·노령연금 수급 요건)</label>
+          <label class="chk"><input type="checkbox" id="married"> 배우자가 있어 배우자 동반 탈락 위험도 확인</label>
+        </div>
+      </details>
+
+      <div class="callout" id="input-error" hidden></div>
+    </section>
+
+    <!-- ── 2. 결과 ─────────────────────────────────────────── -->
+    <section class="panel result" id="sec-result">
+      <div class="panel-head">
+        <span class="step">2</span>
+        <h2>내 연금, 언제 받으면 유리한가</h2>
+        <span class="asof" id="result-asof">기대수명 85세 기준</span>
+      </div>
+
+      <div class="rec" id="rec">
+        <span class="rec-tag" id="rec-tag">요약</span>
+        <strong class="rec-title" id="rec-title">-</strong>
+        <p class="rec-text" id="rec-text">-</p>
+        <p class="rec-foot" id="rec-foot">-</p>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi main">
+          <span class="kpi-label">정상 수령 월액</span>
+          <span class="kpi-value" id="kpi-normal">-</span>
+          <span class="kpi-foot" id="kpi-normal-foot">지급률 100%</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">조기 수령 월액</span>
+          <span class="kpi-value" id="kpi-early">-</span>
+          <span class="kpi-foot" id="kpi-early-foot">-</span>
+        </div>
+        <div class="kpi gain">
+          <span class="kpi-label">연기 수령 월액</span>
+          <span class="kpi-value" id="kpi-defer">-</span>
+          <span class="kpi-foot" id="kpi-defer-foot">-</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">손익분기 나이</span>
+          <span class="kpi-value" id="kpi-breakeven">-</span>
+          <span class="kpi-foot" id="kpi-breakeven-foot">-</span>
+        </div>
+      </div>
+
+      <div class="warn-list" id="warn-list"></div>
+
+      <div class="share-btns" style="margin-top:16px">
+        <button type="button" class="btn primary" id="btn-card">결과 이미지 저장</button>
+        <button type="button" class="btn" id="btn-copy">요약 복사</button>
+        <button type="button" class="btn" id="btn-link">조건 링크 복사</button>
+      </div>
+      <p class="hint" id="share-msg">결과 이미지는 1080×1350 크기로 저장됩니다. 이름·주소는 담기지 않습니다.</p>
+    </section>
+
+    <!-- ── 3. 시나리오 비교 ────────────────────────────────── -->
+    <section class="panel" id="sec-compare">
+      <div class="panel-head">
+        <span class="step">3</span>
+        <h2>조기 · 정상 · 연기 — 기대수명까지 받는 총액</h2>
+        <span class="asof" id="compare-asof">기대수명 85세</span>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>구분</th><th>받기 시작</th><th class="num">월 수령액</th><th class="num">받는 개월</th><th class="num" id="cmp-total-head">총 수령액(명목)</th><th class="num" id="cmp-diff-head">정상 대비</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>조기 수령</td>
+              <td id="cmp-early-start">-</td>
+              <td class="num" id="cmp-early-monthly">-</td>
+              <td class="num" id="cmp-early-months">-</td>
+              <td class="num" id="cmp-early-total">-</td>
+              <td class="num" id="cmp-early-diff">-</td>
+            </tr>
+            <tr>
+              <td>정상 수령</td>
+              <td id="cmp-normal-start">-</td>
+              <td class="num" id="cmp-normal-monthly">-</td>
+              <td class="num" id="cmp-normal-months">-</td>
+              <td class="num" id="cmp-normal-total">-</td>
+              <td class="num" id="cmp-normal-diff">기준</td>
+            </tr>
+            <tr>
+              <td>연기 수령</td>
+              <td id="cmp-defer-start">-</td>
+              <td class="num" id="cmp-defer-monthly">-</td>
+              <td class="num" id="cmp-defer-months">-</td>
+              <td class="num" id="cmp-defer-total">-</td>
+              <td class="num" id="cmp-defer-diff">-</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note" id="compare-note">-</p>
+    </section>
+
+    <!-- ── 4. 손익분기 ─────────────────────────────────────── -->
+    <section class="panel" id="sec-breakeven">
+      <div class="panel-head">
+        <span class="step">4</span>
+        <h2>손익분기 나이 — 어디서 역전되나</h2>
+        <span class="asof" id="be-asof">현재가치 기준</span>
+      </div>
+      <div class="verdicts two">
+        <div class="verdict" id="be-early-card">
+          <header><span class="v-kind">조기 vs 정상</span><span class="v-status" id="be-early-status">-</span></header>
+          <p class="v-line"><span class="v-label">정상이 따라잡는 나이</span><b id="be-early-age">-</b></p>
+          <p class="v-line"><span class="v-label">월 차액</span><b id="be-early-gap">-</b></p>
+          <p class="v-line"><span class="v-label">기대수명까지 총액 차</span><b id="be-early-total">-</b></p>
+          <p class="v-gap" id="be-early-note">-</p>
+        </div>
+        <div class="verdict" id="be-defer-card">
+          <header><span class="v-kind">연기 vs 정상</span><span class="v-status" id="be-defer-status">-</span></header>
+          <p class="v-line"><span class="v-label">연기가 앞서는 나이</span><b id="be-defer-age">-</b></p>
+          <p class="v-line"><span class="v-label">월 차액</span><b id="be-defer-gap">-</b></p>
+          <p class="v-line"><span class="v-label">기대수명까지 총액 차</span><b id="be-defer-total">-</b></p>
+          <p class="v-gap" id="be-defer-note">-</p>
+        </div>
+      </div>
+      <p class="table-note">손익분기 나이는 <b>기대수명 <span id="be-life">85</span>세까지</b> 매달 받는 금액을 누적해 처음 역전되는 달로 계산합니다. 할인을 넣으면 먼저 받은 돈을 굴린 것과 같은 기준이 되어 <b>연기 쪽이 더 늦게 유리해집니다</b>. 연금액은 매년 물가에 연동되므로(<a href="https://www.law.go.kr/법령/국민연금법" target="_blank" rel="noopener">국민연금법 제51조제2항</a>) 물가연동률은 모든 시나리오에 똑같이 적용됩니다.</p>
+    </section>
+
+    <!-- ── 5. 소득활동 ─────────────────────────────────────── -->
+    <section class="panel" id="sec-work">
+      <div class="panel-head">
+        <span class="step">5</span>
+        <h2>소득이 있으면 — 두 가지 기준을 나눠 봅니다</h2>
+        <span class="asof" id="work-asof">2026년 A값 3,193,511원</span>
+      </div>
+
+      <div class="verdicts two">
+        <div class="verdict" id="work-early-card">
+          <header><span class="v-kind">조기 수령 중</span><span class="v-status" id="work-early-status">-</span></header>
+          <p class="v-line"><span class="v-label">기준</span><b>월평균소득 &gt; A값 3,193,511원</b></p>
+          <p class="v-line"><span class="v-label">내 월평균소득</span><b id="work-early-income">-</b></p>
+          <p class="v-gap" id="work-early-note">-</p>
+        </div>
+        <div class="verdict" id="work-normal-card">
+          <header><span class="v-kind">정상 개시 후 5년</span><span class="v-status" id="work-normal-status">-</span></header>
+          <p class="v-line"><span class="v-label">기준</span><b>월평균소득 ≥ A값+200만원 5,193,511원</b></p>
+          <p class="v-line"><span class="v-label">월 감액액</span><b id="work-normal-deduction">-</b></p>
+          <p class="v-gap" id="work-normal-note">-</p>
+        </div>
+      </div>
+
+      <h3 class="sub-h">재직 중 감액 구간 (2026-06-17 시행 개정)</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>A값 초과소득월액</th><th class="num">월 감액액</th><th class="num">근로소득만 있을 때 월급여(12개월 종사)</th></tr></thead>
+          <tbody>
+            <tr><td>200만원 이상 ~ 300만원 미만</td><td class="num">15만원 + 초과분 15%</td><td class="num">6,322,117원 이상</td></tr>
+            <tr><td>300만원 이상 ~ 400만원 미만</td><td class="num">30만원 + 초과분 20%</td><td class="num">7,374,749원 이상</td></tr>
+            <tr><td>400만원 이상</td><td class="num">50만원 + 초과분 25%</td><td class="num">8,424,502원 이상</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">감액 한도는 <b>노령연금액의 1/2</b>이고, 감액되는 달에는 <b>부양가족연금이 지급되지 않습니다</b>(국민연금법 제63조의2). 2025년 12월 개정으로 2026년 6월 17일부터는 <b>A값+200만원 이상</b>일 때만 감액하며(2025년 1월 1일 이후 소득부터 적용), 그 전에는 A값을 넘기만 하면 감액했습니다. 지급개시연령부터 5년이 지나면 다시 전액을 받습니다.</p>
+    </section>
+
+    <!-- ── 6. 건보 피부양자 ────────────────────────────────── -->
+    <section class="panel" id="sec-health">
+      <div class="panel-head">
+        <span class="step">6</span>
+        <h2>건강보험 피부양자 임계점</h2>
+        <span class="asof" id="health-asof">-</span>
+      </div>
+      <p class="lead-sm">공적연금은 <b>받은 금액 전액</b>이 소득 합계에 들어갑니다. 연간 연금액이 기준을 넘으면 직장가입자의 피부양자에서 빠져 <b>지역가입자</b>로 전환되고, 배우자도 함께 탈락할 수 있습니다.</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>시나리오</th><th class="num">연 연금액</th><th class="num">소득 합계</th><th class="num">기준</th><th>판정</th></tr></thead>
+          <tbody>
+            <tr><td>조기 수령</td><td class="num" id="hl-early-year">-</td><td class="num" id="hl-early-total">-</td><td class="num" id="hl-early-limit">-</td><td id="hl-early-verdict">-</td></tr>
+            <tr><td>정상 수령</td><td class="num" id="hl-normal-year">-</td><td class="num" id="hl-normal-total">-</td><td class="num" id="hl-normal-limit">-</td><td id="hl-normal-verdict">-</td></tr>
+            <tr><td>연기 수령</td><td class="num" id="hl-defer-year">-</td><td class="num" id="hl-defer-total">-</td><td class="num" id="hl-defer-limit">-</td><td id="hl-defer-verdict">-</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note" id="health-note">-</p>
+      <p class="hint">탈락하면 지역가입자 보험료(연금소득의 50%를 소득으로 반영)가 새로 붙습니다. <a href="https://jkjh4214-art.github.io/health-plan/"><b>건보플랜</b></a>에서 월 보험료와 임의계속가입을 함께 비교해 보세요.</p>
+    </section>
+
+    <!-- ── 7. 근거 ─────────────────────────────────────────── -->
+    <section class="panel" id="sec-law">
+      <div class="panel-head"><h2>계산 근거 (2026-12-17 확인)</h2></div>
+
+      <h3 class="sub-h">출생연도별 지급개시연령</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>출생연도</th><th class="num">노령연금</th><th class="num">조기노령연금</th><th class="num">연기 종료</th></tr></thead>
+          <tbody>
+            <tr id="age-1952"><td>1952년 이전</td><td class="num">60세</td><td class="num">55세</td><td class="num">65세</td></tr>
+            <tr id="age-1956"><td>1953~1956년</td><td class="num">61세</td><td class="num">56세</td><td class="num">66세</td></tr>
+            <tr id="age-1960"><td>1957~1960년</td><td class="num">62세</td><td class="num">57세</td><td class="num">67세</td></tr>
+            <tr id="age-1964"><td>1961~1964년</td><td class="num">63세</td><td class="num">58세</td><td class="num">68세</td></tr>
+            <tr id="age-1968"><td>1965~1968년</td><td class="num">64세</td><td class="num">59세</td><td class="num">69세</td></tr>
+            <tr id="age-1969"><td>1969년 이후</td><td class="num">65세</td><td class="num">60세</td><td class="num">70세</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">국민연금법 부칙(법률 제11143호) 제6조에 따른 상향 조정입니다. 내 조건: <b id="law-mine">-</b></p>
+
+      <h3 class="sub-h">감액·가산 계산식</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>구분</th><th>계산</th><th>근거</th></tr></thead>
+          <tbody>
+            <tr><td>조기 수령</td><td>월액 = <b>(노령연금액 − 부양가족연금) × 지급률 + 부양가족연금</b><br>지급률 = 100% − 0.5%×앞당긴 개월 (최대 5년 70%)</td><td>법 제61조제2항</td></tr>
+            <tr><td>연기 수령</td><td>월액 = <b>비연기분 + 연기분 × (1 + 0.6%×미룬 개월) + 부양가족연금</b><br>가산은 연기한 금액에만 (최대 5년 36%)</td><td>법 제62조제2~4항</td></tr>
+            <tr><td>부분연기</td><td>노령연금액의 <b>50·60·70·80·90%</b> 중 선택, 나머지는 정상 개시부터 지급</td><td>법 제62조제3항</td></tr>
+            <tr><td>재직 감액</td><td>A값+200만원 이상 → 구간별 감액 (한도 노령연금액의 1/2)</td><td>법 제63조의2</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-h">2026년 기준값</h3>
+      <ul class="plain">
+        <li>2026년 A값 <b>3,193,511원</b> (2025년 3,089,062원 대비 3.4%↑) — 보건복지부 고시 제2026-12호</li>
+        <li>부양가족연금 — 배우자 연 <b>306,630원</b>, 자녀·부모 1인당 연 <b>204,360원</b> (2026년 2.1% 인상)</li>
+        <li>재직 감액 기준 <b>5,193,511원</b> = A값 + 200만원 (2026-06-17 시행 개정)</li>
+        <li>보험료율 <b>9.5%</b>(2026) → 매년 0.5%p씩 올려 <b>2033년 13%</b>, 소득대체율 <b>43%</b>(2026년부터)</li>
+        <li>건강보험 피부양자 — 소득 합계 연 <b>2,000만원</b>, 재산 과표 <b>5.4억 초과~9억 이하</b>면 연 <b>1,000만원</b></li>
+      </ul>
+    </section>
+
+    <!-- ── 8. 함께 알아 둘 것 ──────────────────────────────── -->
+    <section class="panel" id="sec-note">
+      <div class="panel-head"><h2>숫자 밖에서 갈리는 것들</h2></div>
+      <div class="warn-list">
+        <div class="warn low"><b>연기 가산분은 유족연금에 반영되지 않습니다</b><p>지급을 미뤄 늘어난 금액은 유족연금액을 계산할 때 쓰이지 않습니다. 배우자에게 남길 유족연금이 중요하다면 연기의 이점이 계산보다 작아질 수 있습니다.</p></div>
+        <div class="warn low"><b>기초연금 — 감액은 가입기간 기준, 소득인정액은 실제 수령액</b><p>국민연금 수급자의 기초연금액은 조기·연기로 달라진 수령액이 아니라 <b>가입기간으로 정해지는 소득재분배급여금액(A급여)</b>을 기준으로 감액 폭을 계산합니다(기초연금법 시행령 제7조). 반면 기초연금 수급 자격을 보는 <b>소득인정액에는 실제로 받는 연금액</b>이 들어가므로, 연기로 연금이 크게 늘면 소득인정액이 올라 기초연금 대상에서 빠질 수 있습니다.</p></div>
+        <div class="warn"><b>2026년 모수개혁 — 내는 돈과 받는 돈이 함께 바뀝니다</b><p>보험료율은 2026년 9.5%에서 매년 0.5%p씩 올라 2033년 13%가 되고, 명목소득대체율은 2026년부터 43%로 고정됩니다. 이미 받고 있는 연금액에는 소득대체율 변경이 적용되지 않고, 2026년 이후 가입기간분에만 적용됩니다.</p></div>
+        <div class="warn"><b>건강보험료·연금소득세도 달라집니다</b><p>연기로 월 연금액이 커지면 건강보험료와 연금소득세 기준이 함께 올라갑니다. 피부양자에서 탈락하는 경우 지역가입자 보험료가 매달 새로 나갑니다.</p></div>
+      </div>
+    </section>
+
+    <!-- ── FAQ ─────────────────────────────────────────────── -->
+    <section class="panel faq" id="sec-faq">
+      <div class="panel-head"><h2>자주 묻는 질문</h2></div>
+
+      <details open>
+        <summary>조기 수령과 연기 수령, 손익분기는 어떻게 계산하나요?</summary>
+        <p>조기 수령은 앞당긴 개월 수 × 0.5%만큼 평생 감액되고, 연기 수령은 미룬 개월 수 × 0.6%만큼 평생 가산됩니다. 두 시나리오의 <b>매달 받는 금액을 기대수명까지 누적</b>해 정상 수령 누적액과 처음 교차하는 시점을 손익분기 나이로 보여 줍니다. 조기는 그 나이 <b>전에</b> 세상을 떠나야 유리하고, 연기는 그 나이를 <b>넘겨</b> 살아야 유리합니다.</p>
+      </details>
+      <details>
+        <summary>왜 결과가 국민연금공단 계산기와 조금 다를 수 있나요?</summary>
+        <p>공단 계산기는 수급개시일·생일·가입이력·소득이력까지 반영합니다. 이 도구는 <b>출생연도와 예상 월액</b>만으로 계산하므로, 실제 첫 지급월과 1~2개월 차이가 날 수 있습니다. 받는 금액 자체는 공단의 예상 연금액을 그대로 쓰므로 감액률·가산율만큼만 차이 납니다.</p>
+      </details>
+      <details>
+        <summary>부양가족연금도 감액되거나 가산되나요?</summary>
+        <p>아니요. 조기 수령은 <b>노령연금액에서 부양가족연금을 뺀 금액</b>에만 지급률을 적용하고 부양가족연금은 전액 더합니다(법 제61조제2항). 연기 가산도 부양가족연금을 뺀 금액에만 붙습니다(법 제62조제2항). 다만 재직 감액이 적용되는 달에는 부양가족연금이 지급되지 않습니다.</p>
+      </details>
+      <details>
+        <summary>조기 수령 중에 일을 하면 어떻게 되나요?</summary>
+        <p>조기노령연금은 소득이 없는 것을 전제로 하므로, 월평균소득금액이 <b>2026년 A값 3,193,511원</b>을 넘으면 감액이 아니라 <b>그 기간 전부 지급 정지</b>됩니다(법 제61조제2항, 시행령 제45조). 다시 A값 이하가 되면 신고 후 재개됩니다.</p>
+      </details>
+      <details>
+        <summary>정상 수령 나이에 도달했는데 계속 일하면?</summary>
+        <p>지급개시연령부터 5년 동안은 소득에 따라 감액됩니다. 2026년 6월 17일부터는 <b>A값+200만원(5,193,511원) 이상</b>일 때만 구간별로 감액하고(최대 노령연금액의 1/2), 그 아래 소득은 감액하지 않습니다. 5년이 지나면 다시 전액을 받습니다.</p>
+      </details>
+      <details>
+        <summary>부분연기는 어떻게 계산되나요?</summary>
+        <p>노령연금액의 50~90% 중 일부만 연기할 수 있습니다. 연기하지 않은 부분은 정상 개시연령부터 그대로 받고, 연기한 부분만 0.6%×개월의 가산이 붙어 나중에 지급됩니다. 연기 기간 중에도 <b>연기하지 않은 부분은 계속 들어옵니다</b>.</p>
+      </details>
+      <details>
+        <summary>연기하면 건강보험 피부양자에서 빠지나요?</summary>
+        <p>공적연금은 받은 금액 전액이 소득 합계에 들어갑니다. 연간 연금액이 <b>2,000만원</b>(재산 과표가 5.4억을 넘으면 <b>1,000만원</b>)을 넘으면 피부양자 자격을 잃고 지역가입자가 됩니다. 위 표에서 시나리오별로 바로 확인할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>연기하는 동안 부양가족연금도 멈추나요?</summary>
+        <p>법 제62조제2항이 연기 대상에서 <b>부양가족연금액을 제외</b>하고 있어, 이 계산기는 연기 기간에도 부양가족연금이 계속 지급되는 것으로 봅니다. 신청 전에 국민연금공단(국번없이 1355)에서 한 번 더 확인하시면 좋습니다.</p>
+      </details>
+      <details>
+        <summary>물가연동과 할인은 어떻게 반영하나요?</summary>
+        <p>국민연금액은 매년 전년도 소비자물가상승률만큼 인상됩니다. 그래서 모든 시나리오에 같은 물가연동률을 적용하고, 여기에 <b>할인율</b>을 넣으면 “먼저 받은 돈을 그만큼 굴렸다면”과 같은 기준으로 비교합니다. 할인을 넣을수록 연기 수령이 유리해지는 시점이 늦어집니다.</p>
+      </details>
+    </section>
+
+    <section class="panel privacy" id="sec-privacy">
+      <h2>개인정보</h2>
+      <p>출생연도·연금액·소득·재산 값은 기기 안에서만 계산되며 서버로 전송되지 않습니다 · 익명 방문 통계(GA4)만 집계. 이름·주민등록번호·주소는 받지 않으며, 공유 링크에는 숫자와 선택값만 담깁니다.</p>
+    </section>
+  </main>
+
+  <!-- 도구 링크 -->
+  <nav class="tool-links" aria-label="같은 곳에서 만든 도구">
+    <a class="tool-link" href="./" aria-current="page">
+      <span class="tl-tag">연금 수령</span>
+      <b>수령플랜</b>
+      <small>조기·연기 손익분기·피부양자</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/pension-plan/">
+      <span class="tl-tag">연금·절세</span>
+      <b>연금플랜</b>
+      <small>연금저축·IRP·ISA 세액공제</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/health-plan/">
+      <span class="tl-tag">건강보험</span>
+      <b>건보플랜</b>
+      <small>피부양자 탈락·지역가입자</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/unemployment-plan/">
+      <span class="tl-tag">일·고용</span>
+      <b>실업급여플랜</b>
+      <small>구직급여·조기재취업·크레딧</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/welfare-plan/">
+      <span class="tl-tag">복지·지원금</span>
+      <b>복지급여플랜</b>
+      <small>2027 기초생활보장 수급자격</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/kidsbenefit/">
+      <span class="tl-tag">아이 지원금</span>
+      <b>아이플랜</b>
+      <small>0~8세 지원금 타임라인</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/leaveplan/">
+      <span class="tl-tag">육아휴직</span>
+      <b>리브플랜</b>
+      <small>육아휴직 급여·6+6</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/rent-plan/">
+      <span class="tl-tag">월세</span>
+      <b>월세플랜</b>
+      <small>세액공제 vs 현금영수증</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/lease-plan/">
+      <span class="tl-tag">주거·계약</span>
+      <b>전세플랜</b>
+      <small>전세 D-day·확정일자</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/jeonse-loan/">
+      <span class="tl-tag">주거·계약</span>
+      <b>전세대출플랜</b>
+      <small>버팀목 4종 자격·금리</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/yearend-card/">
+      <span class="tl-tag">연말정산</span>
+      <b>카드플랜</b>
+      <small>25% 문턱·카드 배분</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/checkupplan/">
+      <span class="tl-tag">건강검진</span>
+      <b>검진플랜</b>
+      <small>가족 건강검진·5년 캘린더</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/parking-compare/">
+      <span class="tl-tag">금리</span>
+      <b>금리플랜</b>
+      <small>파킹통장·예적금 비교</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/mvno-rank/">
+      <span class="tl-tag">통신·요금</span>
+      <b>알뜰폰 순위표</b>
+      <small>평생요금제·24개월 월평균</small>
+    </a>
+  </nav>
+
+  <footer>
+    <p><a href="https://jkjh4214-art.github.io/">도구 모음</a> · <a href="./">수령플랜</a> · <a href="https://jkjh4214-art.github.io/pension-plan/">연금플랜</a> · <a href="https://jkjh4214-art.github.io/health-plan/">건보플랜</a> · <a href="https://jkjh4214-art.github.io/welfare-plan/">복지급여플랜</a> · <a href="https://jkjh4214-art.github.io/unemployment-plan/">실업급여플랜</a> · <a href="https://jkjh4214-art.github.io/kidsbenefit/">아이플랜</a> · <a href="https://jkjh4214-art.github.io/leaveplan/">리브플랜</a> · <a href="https://jkjh4214-art.github.io/rent-plan/">월세플랜</a> · <a href="https://jkjh4214-art.github.io/lease-plan/">전세플랜</a> · <a href="https://jkjh4214-art.github.io/jeonse-loan/">전세대출플랜</a> · <a href="https://jkjh4214-art.github.io/yearend-card/">카드플랜</a> · <a href="https://jkjh4214-art.github.io/checkupplan/">검진플랜</a> · <a href="https://jkjh4214-art.github.io/parking-compare/">금리플랜</a> · <a href="https://jkjh4214-art.github.io/mvno-rank/">알뜰폰 순위표</a> · <a href="https://jkjh4214-art.github.io/privacy-ledger/">내 폰만 가계부</a></p>
+    <p class="fine">수령플랜은 정보 제공용 계산기이며 수급 자격·금액을 확정하지 않습니다. 국민연금법(법률 제22096호, 시행 2026-10-20) 제61조·제62조·제63조의2, 같은 법 부칙(법률 제11143호) 제6조, 보건복지부 고시 제2026-12호(2026년 A값 3,193,511원), 2025년 12월 개정 국민연금법(2026-06-17 시행, 재직 감액 기준 A값+200만원), 국민건강보험법 시행규칙 별표 1의2(소득 연 2,000만원·재산 과표 5.4억), 기초연금법 시행령 제7조·제10조를 2026년 12월 17일에 확인해 반영했습니다. 실제 수급액은 국민연금공단 결정에 따릅니다. © 2026 PensionTiming</p>
+  </footer>
+</div>
+
+<script src="engine.js?v=20261217a"></script>
+<script src="app.js?v=20261217a"></script>
+</body>
+</html>

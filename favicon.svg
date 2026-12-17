@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="수령플랜">
+  <rect width="64" height="64" rx="16" fill="#1d4e89"/>
+  <circle cx="32" cy="33" r="13" fill="none" stroke="#fff" stroke-width="3.6"/>
+  <path d="M32 26v7l6 4" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M23 13h18" stroke="#f5d08a" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M32 13v5" stroke="#f5d08a" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

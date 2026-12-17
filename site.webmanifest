@@ -1,0 +1,14 @@
+{
+  "name": "수령플랜 — 국민연금 조기·정상·연기 수령 손익분기 계산기",
+  "short_name": "수령플랜",
+  "description": "출생연도와 예상 연금액으로 조기·정상·연기 수령의 월액과 손익분기 나이, 건보 피부양자 임계점을 계산합니다.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#1d4e89",
+  "lang": "ko-KR",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

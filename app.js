@@ -190,8 +190,12 @@
     parts.push('기대수명까지 ' + won(best.value) + ' · 정상 대비 ' + signed(best.value - r.totals.normal.pv));
     setText('rec-text', parts.join(' · '));
     var beTxt = [];
-    if (r.breakEven.early) beTxt.push('정상이 조기를 따라잡는 나이 ' + r.breakEven.early.label);
-    if (r.breakEven.defer) beTxt.push('연기가 정상을 앞서는 나이 ' + r.breakEven.defer.label);
+    if (r.flags.earlyStopped) {
+      beTxt.push('현재 소득으로는 조기 수령 지급 정지');
+    } else if (r.breakEven.early) {
+      beTxt.push('정상이 조기를 따라잡는 나이 ' + r.breakEven.early.label);
+    }
+    if (r.breakEven.defer && r.defer.monthsDefer > 0) beTxt.push('연기가 정상을 앞서는 나이 ' + r.breakEven.defer.label);
     setText('rec-foot', beTxt.length ? beTxt.join(' · ') : '조기·연기를 선택하면 손익분기 나이가 표시됩니다.');
 
     /* 손익분기 KPI */

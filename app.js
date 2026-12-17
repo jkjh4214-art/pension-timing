@@ -121,10 +121,10 @@
     }
     if (r.flags.earlyStopped) {
       out.push('<div class="warn high"><b>지금 소득으로는 조기 수령을 받을 수 없습니다 — 전액 지급 정지</b><p>' +
-        '월평균소득금액 ' + won(input.income) + '이 2026년 A값 <b>' + won(r.aValue) + '원</b>을 넘습니다. 조기노령연금은 소득이 없는 것을 전제로 하므로 감액이 아니라 <b>청구 자체가 되지 않거나 수급 중 지급이 정지</b>됩니다. 소득이 A값 이하로 내려간 뒤 신고하면 재개됩니다.</p></div>');
+        '월평균소득금액 ' + won(input.income) + '이 2026년 A값 <b>' + won(r.aValue) + '</b>을 넘습니다. 조기노령연금은 소득이 없는 것을 전제로 하므로 감액이 아니라 <b>청구 자체가 되지 않거나 수급 중 지급이 정지</b>됩니다. 소득이 A값 이하로 내려간 뒤 신고하면 재개됩니다.</p></div>');
     } else if (r.flags.workDeducted) {
       out.push('<div class="warn"><b>정상 개시 후 5년은 소득에 따라 감액됩니다</b><p>' +
-        '월평균소득금액 ' + won(input.income) + '은 <b>A값+200만원(' + won(5193511) + '원)</b> 이상이라 월 <b>' +
+        '월평균소득금액 ' + won(input.income) + '은 <b>A값+200만원(' + won(5193511) + ')</b> 이상이라 월 <b>' +
         won(r.work.deduction) + '</b>이 감액됩니다' + (r.work.capped ? ' (한도 적용)' : '') + '. 감액되는 달에는 부양가족연금도 지급되지 않습니다.</p></div>');
     }
     if (input.lifeAge <= r.normalAge) {
@@ -305,7 +305,7 @@
       setText('be-early-age', '계산 불가');
       setText('be-early-gap', signed(r.normal.monthly - r.early.monthly));
       setText('be-early-total', '—');
-      setText('be-early-note', '현재 소득이 A값 ' + won(r.aValue) + '원을 넘어 조기 수령 자체가 정지됩니다. 표의 조기 금액은 소득이 없을 때 받는 금액입니다.');
+      setText('be-early-note', '현재 소득이 A값 ' + won(r.aValue) + '을 넘어 조기 수령 자체가 정지됩니다. 표의 조기 금액은 소득이 없을 때 받는 금액입니다.');
     } else {
       var okEarly = !!r.breakEven.early;
       setText('be-early-status', okEarly ? '역전 ' + r.breakEven.early.label : '기대수명 내 역전 없음');

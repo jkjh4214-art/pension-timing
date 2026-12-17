@@ -37,6 +37,15 @@
   }
   function pct(v) { return (Math.round(v * 1000) / 10) + '%'; }
 
+  /* 마지막 글자의 받침 유무로 목적격 조사 선택 */
+  function josa(word) {
+    var s = String(word || '');
+    if (!s) return '';
+    var code = s.charCodeAt(s.length - 1);
+    if (code < 0xAC00 || code > 0xD7A3) return s + '을';
+    return s + ((code - 0xAC00) % 28 === 0 ? '를' : '을');
+  }
+
   /* ── 입력 ─────────────────────────────────────────────────────── */
   function readInput() {
     var earlyM = (parseInt(val('early-years'), 10) || 0) * 12 + (parseInt(val('early-months'), 10) || 0);
@@ -149,9 +158,9 @@
 
     /* 입력 힌트 */
     setText('hint-age', '정상 수령 ' + r.normalAge + '세 · 조기 ' + r.earlyStartAge + '세부터 · 연기는 ' + r.deferEndAge + '세까지');
-    setText('hint-early', r.earlyStartAge + '세(' + (r.normalAge - 5) + '세)부터 시작 · 지급률 ' + pct(r.early.rate) + ' (감액 ' + pct(r.early.cutRate) + ')');
+    setText('hint-early', r.earlyStartAge + '세부터 시작 · 지급률 ' + pct(r.early.rate) + ' (감액 ' + pct(r.early.cutRate) + ')');
     setText('hint-ratio', r.defer.ratioPercent + '% 연기 · 연기하지 않은 ' + (100 - r.defer.ratioPercent) + '%는 정상 개시부터 지급');
-    setText('hint-defer', (r.normalAge + r.defer.monthsDefer / 12).toFixed(0) + '세 무렵부터 재개 · 가산 ' + pct(r.defer.bonus));
+    setText('hint-defer', ageText(r.normalAge * 12 + r.defer.monthsDefer) + '부터 재개 · 가산 ' + pct(r.defer.bonus));
 
     /* KPI */
     setText('kpi-normal', won(r.normal.monthly));
@@ -300,9 +309,9 @@
       setClass('be-early-card', 'verdict ' + (okEarly ? 'pass' : 'fail'));
       setText('be-early-age', okEarly ? r.breakEven.early.label : '—');
       setText('be-early-gap', '월 ' + signed(r.normal.monthly - r.early.monthly));
-      setText('be-early-total', signed(r.totals.normal.pv - r.totals.early.pv));
+      setText('be-early-total', signed(r.totals.early.pv - r.totals.normal.pv));
       setText('be-early-note', okEarly
-        ? r.early.monthsEarly + '개월 앞당겨 ' + pct(r.early.rate) + '로 받습니다. ' + r.breakEven.early.label + ' 전에 세상을 떠나면 조기 수령이 유리하고, 그 뒤까지 살면 정상 수령이 유리합니다.'
+        ? r.early.monthsEarly + '개월 앞당겨 ' + pct(r.early.rate) + '로 받습니다. ' + josa(r.breakEven.early.label) + ' 전에 세상을 떠나면 조기 수령이 유리하고, 그 뒤까지 살면 정상 수령이 유리합니다.'
         : '기대수명 ' + r.lifeAge + '세까지는 정상 수령이 조기 수령을 앞서지 못합니다.');
     }
 
@@ -324,7 +333,7 @@
       setText('be-defer-gap', '월 ' + signed(r.defer.monthly - r.normal.monthly));
       setText('be-defer-total', signed(r.totals.defer.pv - r.totals.normal.pv));
       setText('be-defer-note', okDefer
-        ? r.defer.monthsDefer + '개월 미뤄 ' + pct(r.defer.bonus) + ' 가산으로 받습니다. ' + r.breakEven.defer.label + '를 넘겨 살면 연기 수령이 유리합니다.'
+        ? r.defer.monthsDefer + '개월 미뤄 ' + pct(r.defer.bonus) + ' 가산으로 받습니다. ' + josa(r.breakEven.defer.label) + ' 넘겨 살면 연기 수령이 유리합니다.'
         : '기대수명 ' + r.lifeAge + '세 안에는 미룬 연금을 회수하지 못합니다. 기대수명을 올리거나 연기 기간을 줄여 확인해 보세요.');
     }
   }
